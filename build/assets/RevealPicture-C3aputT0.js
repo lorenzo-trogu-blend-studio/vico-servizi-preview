@@ -1,0 +1,1 @@
+import{l as e,r as t,u as n}from"./app-CJVlo32g.js";import{r}from"./CtaBand-D3DVQJXI.js";var i=e();function a({image:e,sizes:a,className:o,alt:s,parallax:c=!0,delay:l}){return e?(0,i.jsx)(r,{variant:`media`,delay:l,className:n(`overflow-clip`,c&&`parallax`,o),children:(0,i.jsx)(t,{image:e,alt:s,sizes:a,cover:!0,className:`block h-full`})}):null}export{a as t};
