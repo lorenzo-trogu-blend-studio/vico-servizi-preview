@@ -1,0 +1,1 @@
+import{g as e,m as t,p as n}from"./app-D6wthz3o.js";var r=n();function i({text:n,className:i}){let a=e(n);return a.length?(0,r.jsx)(`div`,{className:t(`prose-vico`,i),children:a.map((e,t)=>(0,r.jsx)(`p`,{children:e},t))}):null}export{i as t};
