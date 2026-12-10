@@ -1,0 +1,1 @@
+import{m as e,p as t,s as n,t as r}from"./app-DalG6roc.js";var i=t();function a({image:t,sizes:a,className:o,alt:s,parallax:c=!0,delay:l}){return t?(0,i.jsx)(n,{variant:`media`,delay:l,className:e(`overflow-clip`,c&&`parallax`,o),children:(0,i.jsx)(r,{image:t,alt:s,sizes:a,cover:!0,className:`block h-full`})}):null}export{a as t};

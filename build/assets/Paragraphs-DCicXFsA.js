@@ -1,1 +1,0 @@
-import{f as e,l as t,u as n}from"./app-CJVlo32g.js";var r=t();function i({text:t,className:i}){let a=e(t);return a.length?(0,r.jsx)(`div`,{className:n(`prose-vico`,i),children:a.map((e,t)=>(0,r.jsx)(`p`,{children:e},t))}):null}export{i as t};
