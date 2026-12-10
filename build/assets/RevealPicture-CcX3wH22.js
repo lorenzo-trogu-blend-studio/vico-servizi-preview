@@ -1,0 +1,1 @@
+import{l as e,m as t,p as n,t as r}from"./app-Cn2i8Rof.js";var i=n();function a({image:n,sizes:a,className:o,alt:s,parallax:c=!0,delay:l}){return n?(0,i.jsx)(e,{variant:`media`,delay:l,className:t(`overflow-clip`,c&&`parallax`,o),children:(0,i.jsx)(r,{image:n,alt:s,sizes:a,cover:!0,className:`block h-full`})}):null}export{a as t};
