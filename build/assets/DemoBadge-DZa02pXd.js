@@ -1,1 +1,0 @@
-import{p as e}from"./app-iD00Yv66.js";var t=e();function n({className:e=``}){return(0,t.jsx)(`span`,{className:`label inline-block bg-[#ffe9a8] px-2.5 py-1.5 text-xs text-antracite ${e}`,children:`Esempio dimostrativo`})}export{n as t};
